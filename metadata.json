@@ -1,0 +1,6 @@
+{
+  "name": "SkyNest 3D Cabin Seat Booking",
+  "description": "Interactive 3D aircraft cabin seat booking demo for SkyNest flight SN-408 (Delhi to Mumbai) built with Three.js and GSAP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
